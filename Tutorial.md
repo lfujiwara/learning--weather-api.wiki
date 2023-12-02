@@ -17,7 +17,7 @@ Follow the first commits on the repo: https://github.com/lfujiwara/learning--wea
 ## Configure repository
 - Create an environment called `production` on the repository: Settings -> Environments
 	- Add a secret to the **environment**: `AZURE_WEBAPP_PUBLISH_PROFILE` using the contents of the publish profile downloaded earlier.
-	- Add a variable to the **environment**: `AZURE_WEBAPP_NAME`, using the name of the Web App you create earlier.
+	- Add a variable to the **environment**: `AZURE_WEBAPP_NAME`, using the name of the Web App you created earlier.
 - Create GitHub PAT on https://github.com/settings/tokens, with `write:packages` permission. Also add a reminder to update it on your calendar if you plan to keep using this project.
 	- Add the PAT as **repository** secret to the with the key `GHP_PAT` and a **repository** variable with your GitHub username under the `GHP_PAT_OWNER` key, under repository settings -> Security -> Actions.
 ## Update WebApp configurations
